@@ -9,7 +9,7 @@ a{color:inherit}.tag{display:inline-block;background:var(--ink);color:var(--yell
 .brand{display:flex;width:max-content;align-items:center;gap:12px;margin-bottom:24px;font:22px/1 Head;text-decoration:none}.brand img{height:52px;width:auto}
 .about{margin:14px 0 20px}
 .btns{display:flex;flex-wrap:wrap;gap:14px}.btn{border:3px solid var(--ink);padding:10px 20px;background:var(--yellow);text-decoration:none;box-shadow:5px 5px 0 var(--ink)}
-.btn.sub{background:#fff}.video{aspect-ratio:16/9;width:100%;border:3px solid var(--ink);margin-bottom:20px}
+.btn.sub{background:#fff}.deck{container-type:inline-size;margin-top:26px}.deck iframe{display:block;width:100%;height:calc(56.25cqw + 48px);border:0}.video{aspect-ratio:16/9;width:100%;border:3px solid var(--ink);margin-bottom:20px}
 .toc{list-style:none;margin:28px 0;padding:0;border-top:3px solid var(--ink)}
 .toc li{display:flex;gap:14px;border-bottom:1px solid #bbb;padding:7px 2px}.toc .n{width:1.8em}.toc a.t{flex:1}
 .ch{margin-top:56px}.ch header{border-bottom:5px solid var(--ink);padding-bottom:10px;display:flex;gap:14px;align-items:center}
@@ -35,7 +35,7 @@ footer{margin-top:50px;border-top:3px solid var(--ink);padding-top:12px;font-siz
 .brand{display:none}
 body{background:#fff;font-size:10pt;line-height:1.6}main{max-width:none;padding:0}
 h1{font-size:30pt}h2{font-size:17pt}h3{font-size:10.5pt;margin:12px 0 5px;break-after:avoid}
-.btns,.video,details{display:none}.answers{display:block}
+.btns,.video,.deck,details{display:none}.answers{display:block}
 .ch{margin:0;break-before:page}.figs{gap:12px}figcaption{font-size:9pt}table,.qa{font-size:9.5pt}
 th,td,dt,dd{padding-top:4px;padding-bottom:4px}.no{font-size:16pt}.time{font-size:9pt}
 figure,dl div,tr,.q,.qa div,.ans{break-inside:avoid}.q{padding:8px 14px;margin:9px 0}footer{font-size:8.5pt;margin-top:24px}
@@ -44,7 +44,8 @@ figure,dl div,tr,.q,.qa div,.ans{break-inside:avoid}.q{padding:8px 14px;margin:9
 <p class="tag">生成AIパスポート</p>
 <h1>AIの基礎と歴史</h1>
 <p class="about">ルールベースと機械学習の違いから、ニューラルネットワーク、AIの歴史まで。生成AIの土台を図で解説します。2027年2月からの新しいシラバスに対応。</p>
-<div class="btns" data-video=2kzaJ-u3xlQ><a class="btn" href="https://www.youtube.com/watch?v=2kzaJ-u3xlQ&t=0s">動画を見る</a><a class="btn sub" href="gaip-v1-ai.pdf" download>印刷用 PDF</a><a class="btn sub" href="gaip-v1-ai-slides.pdf">スライドで見る</a></div>
+<div class="btns" data-video=2kzaJ-u3xlQ><a class="btn" href="https://www.youtube.com/watch?v=2kzaJ-u3xlQ&t=0s">動画を見る</a><a class="btn sub" href="gaip-v1-ai.pdf" download>印刷用 PDF</a><a class="btn sub" href="gaip-v1-ai-slides.pdf" download>スライドの PDF</a></div>
+<div class="deck"><h3>スライドで見る</h3><iframe src="slides.html" title="スライド" loading="lazy" allow="fullscreen"></iframe></div>
 <ol class="toc">
 <li><span class="n">1</span><a class="t" href="#c1">生成AIパスポートの試験の形</a><a class="time" href="https://www.youtube.com/watch?v=2kzaJ-u3xlQ&t=0s">動画 0:00</a></li>
 <li><span class="n">2</span><a class="t" href="#c2">ルールベースと機械学習の違い</a><a class="time" href="https://www.youtube.com/watch?v=2kzaJ-u3xlQ&t=648s">動画 10:48</a></li>
