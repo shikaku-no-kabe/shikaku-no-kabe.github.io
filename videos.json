@@ -10,6 +10,7 @@
 ["ai901-vision","画像の読み書き","AI-901",["画像の読み書き"]],
 ["ai901-content-understanding","情報抽出","AI-901",["情報抽出"]],
 ["ai901-similar-features","似た機能の見分け方","AI-901",["似た機能の見分け方"]],
+["de-pro-text","DE Professional 学習テキスト","DE Professional",["Databricksの土台","データを取り込む","ストリームで処理する","パイプラインを組む","加工とモデリング","速く安くする","守る・共有する","ジョブを運用する","開発して本番に出す","試験対策と予想問題"]],
 ["dep-v1-base","Databricksの基礎","DE Professional",["Delta Lakeの仕組み","マネージドテーブルと外部テーブル","Sparkの分散処理の仕組み","コンピュートの選び方"]],
 ["dep-v2-ingest","データの取り込み","DE Professional",["Auto Loaderの使い方","Auto Loaderのスキーマ進化","Kafkaからのデータ取り込み","Lakeflow Connectの使い方","Lakehouse Federation","OpenSharingでのデータ共有"]],
 ["dep-v3-streaming","ストリーム処理","DE Professional",["チェックポイントの仕組み","出力モードとトリガーの選び方","ウォーターマークの仕組み","foreachBatchの使い方","ストリーム結合の仕組み"]],
