@@ -46,7 +46,7 @@ function more(){
   const f=document.createDocumentFragment();
   for(const [v,hits] of found.slice(shown,shown+STEP)){
     const li=el('li');li.append(el('a','t',v.title,v.id+'/'));if(v.series)li.append(el('span','tag',v.series));
-    if(hits.length&&v.names.length>1){const d=el('div','hits');for(const i of hits.slice(0,5))d.append(el('a','',(i+1)+'章 '+v.names[i],v.id+'/#'+(i+2)));li.append(d)}
+    if(hits.length&&v.names.length>1){const d=el('div','hits');for(const i of hits.slice(0,5))d.append(el('a','',(i+1)+'章 '+v.names[i],v.id+'/#c'+(i+1)));li.append(d)}
     f.append(li);
   }
   $('list').append(f);shown+=STEP;$('more').hidden=shown>=found.length;
