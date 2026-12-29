@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>DE Professional 用語集｜資格の壁</title>
+<meta name="description" content="DE Professionalの用語を、つながりと見分け方で整理した用語集です。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;600&family=Noto+Serif+JP:wght@500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e8eeee);--sub:light-dark(#50585e,#a3b1b3);--teal:light-dark(#0b5d63,#7fd0d4);--band:light-dark(#0b5d63,#0a3d42);--rule:light-dark(#d5dadb,#2b383b);--soft:light-dark(#eaf3f3,#142427)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,"Noto Sans JP",sans-serif;overflow-x:clip}
+header,main,footer{padding-inline:max(16px,calc((100vw - 1160px)/2))}
+header{background:var(--band);color:#fff;padding-block:32px 24px}
+h1,h2{font-family:"Libre Caslon Text","Noto Serif JP",serif;font-weight:500;line-height:1.2;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}
+header p{margin:10px 0 20px;max-width:44em}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px}
+input,button{font:inherit;min-height:46px;border-radius:4px;border:1px solid #fff}
+input{width:100%;padding:0 14px;background:#fff;color:#14161a}
+button{cursor:pointer;padding:0 16px;background:transparent;color:#fff}
+button[aria-pressed=true]{background:#fff;color:#0b5d63;font-weight:600}
+:focus-visible{outline:3px solid #e0a83c;outline-offset:2px}
+#tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#tabs button{min-height:44px;padding:0 12px;font-size:14px;border-color:#ffffff80}
+main{padding-block:20px 48px}
+#count{color:var(--sub);font-size:14px;margin:0}
+section{margin-top:30px}
+h2{font-size:26px;padding-bottom:10px;border-bottom:2px solid var(--teal)}
+h2 small{font:14px Inter,"Noto Sans JP",sans-serif;color:var(--sub);margin-left:10px}
+.t{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:4px 32px;padding:16px 0;border-bottom:1px solid var(--rule)}
+h3{font-size:17px;line-height:1.45;margin:0;overflow-wrap:anywhere}
+.alt,.ch{font-size:13px;color:var(--sub);margin:2px 0 0}
+.m p{margin:0;max-width:44em}
+.m .hint{margin-top:6px;padding:6px 12px;background:var(--soft)}
+.hint b{color:var(--teal);margin-right:.6em}
+code{font:.9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere;color:var(--teal)}
+#views{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+#map{background:var(--soft);padding:24px max(16px,calc((100vw - 1160px)/2)) 28px}
+#map[hidden],#tabs[hidden]{display:none}
+#map p{margin:18px 0 6px;font-weight:600;font-size:15px}#map p:first-child{margin-top:0}
+#map div{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+#map a{display:block;padding:12px 14px;border:1px solid var(--teal);border-radius:4px;background:var(--bg);color:var(--ink);text-decoration:none;min-height:44px}
+#map a b{display:block;color:var(--teal);font-size:17px;line-height:1.35}
+#map a span{font-size:13px;line-height:1.5;color:var(--sub);display:block;margin-top:3px}
+#map .flow{gap:8px 26px}
+#map .flow a{position:relative;background:var(--band);border-color:var(--band)}#map .flow a b{color:#fff}#map .flow a span{color:#dcecec}
+@media(min-width:900px){#map .flow a:not(:last-child)::after{content:"→";position:absolute;right:-22px;top:50%;translate:0 -50%;color:var(--teal);font-weight:600}}
+section>.lead{margin:8px 0 0;color:var(--sub)}
+.q{margin-top:26px}
+.q h3{font-size:19px}
+.q>.why{margin:4px 0 6px;max-width:46em}
+.q .ts{border-left:2px solid var(--rule);padding-left:18px}
+.q .t{padding:12px 0;grid-template-columns:minmax(0,250px) minmax(0,1fr)}
+.q .t:last-child{border-bottom:0}
+.q h4{font-size:16px;line-height:1.45;margin:0;overflow-wrap:anywhere}
+.show{display:none}
+.hide .t:not(.open) .m>*{display:none}
+.hide .t:not(.open) .show{display:block;color:var(--teal);border:1px solid var(--rule);width:100%;min-height:52px}
+footer{padding-block:20px 40px;color:var(--sub);font-size:14px;border-top:1px solid var(--rule)}
+@media(max-width:700px){.t,.q .t{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:minmax(0,1fr)}}
+.site{display:flex;flex-wrap:wrap;gap:0 20px;margin:0 0 8px!important}.site a{color:#fff;display:inline-flex;align-items:center;min-height:44px}.ch a{color:var(--teal)}</style></head><body>
+<header><p class="site"><a href="../">資格の壁</a><a href="./">DE Professional 学習テキスト</a></p>
+<h1>DE Professional 用語集</h1>
+<p>Databricks Certified Data Engineer Professional（2026年10月9日版）の用語を、データの流れのどこで、何に困ったときに使うかでつなげました。</p>
+<div id="views" role="group" aria-label="並べ方"><button data-v="map">つながりで見る</button><button data-v="exam">試験の分野で見る</button></div>
+<div class="tools"><input id="q" type="search" placeholder="用語・意味・コードで検索" aria-label="検索"><button id="hide" aria-pressed="false">意味を隠して覚える</button></div>
+<div id="tabs" role="group" aria-label="分野"></div>
+</header>
+<nav id="map" aria-label="データの流れの地図"></nav>
+<main><p id="count" aria-live="polite"></p><div id="list"></div></main>
+<footer>動画シリーズの材料（2026年12月26日に docs.databricks.com の AWS 版などで確認）から作成。Preview・Beta の機能や対応バージョンは変わることがあります。割合は試験ガイドの配分です。つながりの分け方は、覚えやすさのために付けたものです。分野は用語の主な使いどころで分けたもので、ほかの分野の問題にも出ます。<br>機能の説明は2026年12月に公式ドキュメントで確認したものです。例の店・数字・問題は自作で、試験の主催団体とは関係ありません。</footer>
+<script type="text/plain" id="data">
+# 土台|
+Delta Lake||Parquet のデータファイルにトランザクションログを付けて、壊れにくいテーブルとして扱う仕組み。|ログに載ったファイルだけがテーブルの中身。書き込みの途中で落ちても、半分だけ読まれることはない。|Delta Lakeの仕組み
+トランザクションログ|transaction log / `_delta_log`|どのファイルを足し、どれを外したかの記録。1回のコミットが1つの版になる。||Delta Lakeの仕組み
+タイムトラベル|time travel|前の版のテーブルを読む機能。`VERSION AS OF` か `TIMESTAMP AS OF` で指定する。|返るのは「その時点のテーブルの姿」。どの行が変わったかを知りたいなら Change Data Feed。|Delta Lakeの仕組み
+RESTORE||テーブルを前の版の状態に戻すコマンド。|読むだけならタイムトラベル、戻すなら RESTORE。|Delta Lakeの仕組み
+VACUUM||もう参照されていない古いファイルを、保持期間が過ぎてから物理的に消すコマンド。保持期間の既定は7日。|流すと、消えたファイルが要る前の版には戻れない。|Delta Lakeの仕組み
+マネージドテーブル|managed table|データファイルの置き場所と手入れを Unity Catalog に任せるテーブル。`LOCATION` を書かずに作る。|DROP すると、復旧期間（既定7日）のあとデータも消える。予測的最適化の対象はこちらだけ。|マネージドテーブルと外部テーブル
+外部テーブル|external table|自分で決めた保存場所のファイルを登録するテーブル。`LOCATION` を書いて作る。|DROP してもデータファイルは残る。|マネージドテーブルと外部テーブル
+UNDROP TABLE||消したテーブルを7日以内なら元に戻すコマンド。|主キー・外部キーの制約は戻らない。|マネージドテーブルと外部テーブル
+ドライバーとエグゼキューター|driver / executor|ドライバーは仕事を分けて配る役。エグゼキューターはワーカーの上で実際に計算する役。||Sparkの分散処理の仕組み
+パーティション（Spark）|partition|処理のために分けたデータのかたまり。1つのタスクが1つを処理する。|保存のときにフォルダを分ける「テーブルのパーティション」とは別の話。|Sparkの分散処理の仕組み
+シャッフル|shuffle|集計や結合のために、同じキーのデータを集め直すこと。ディスクとネットワークを使うので重い。|ステージはシャッフルで区切られる。|Sparkの分散処理の仕組み
+ジョブ・ステージ・タスク（Spark）|job / stage / task|アクションで生まれる計算がジョブ。それをシャッフルで区切ったものがステージ。1つのパーティションを処理する最小単位がタスク。|タスクが1つだけのステージは、ワーカーを足しても速くならない。|Sparkの分散処理の仕組み
+# コード開発|23%
+サーバーレスコンピュート|serverless compute|機械の種類や台数を Databricks が決めて管理する計算資源。ノートブックとジョブの基本の選択肢。|RDD API・R・Spark UI は使えない。ストリームのトリガーは実質 availableNow。|コンピュートの選び方
+all-purpose compute|汎用コンピュート|対話的な開発のために、みんなで使うクラスタ。|ジョブに使うのは原則避ける。単価が高く、使っていない間も料金がかかりやすい。|コンピュートの選び方
+jobs compute|ジョブコンピュート|ジョブの実行のために立ち上がり、終われば止まるクラスタ。|サーバーレスに無い設定が要る、SQL 以外のジョブに向く。|コンピュートの選び方
+SQL warehouse|SQL ウェアハウス|SQL を流すための計算資源。サーバーレス・pro・classic がある。|1つのクエリが重いならサイズを上げる。順番待ちが長いなら最大クラスター数を増やす。|コンピュートの選び方
+パフォーマンスモード|performance mode|サーバーレスのジョブの動かし方。標準は起動が遅い代わりに DBU が少なく、パフォーマンス最適化は速く起動する。|夜間や定時の処理は標準、人が待つ処理は最適化。結果は同じ。|コンピュートの選び方
+サーバーレスの環境|environment / environment version|サーバーレスで使う Python の版とライブラリの組み合わせ。環境バージョンで固定できる。|高メモリの設定で増えるのはノートブックの REPL のメモリ。Spark セッションのメモリは変わらない。|コンピュートの選び方
+Structured Streaming|構造化ストリーミング|増え続けるデータを「行が足され続けるテーブル」とみなし、増えた分だけ処理する Spark の仕組み。||ストリーム処理の基本
+マイクロバッチ|micro-batch|ストリームを小分けにして処理する、その1回分。||ストリーム処理の基本
+チェックポイント|checkpoint|どこまで処理したかと途中経過の記録。落ちても続きから再開できる。|クエリごとに別の場所に置く。消すか場所を変えると最初からになる。|チェックポイントの仕組み
+exactly-once と at-least-once||exactly-once は結果に1回だけ反映されること。at-least-once は少なくとも1回で、重なることがある。|`foreachBatch` は既定で at-least-once。送り元が2回送った重複は、exactly-once でも消えない。|チェックポイントの仕組み
+冪等|べきとう / idempotent|同じ処理を何回流しても、結果が1回のときと同じになる性質。|やり直しても安全なのは上書きや MERGE。追記は二重になりうる。|ジョブの修復実行
+出力モード|output mode|ストリームの結果のうち、どの行を書き出すかの設定。append は確定した行だけ、update は変わった行だけ、complete は毎回全部。|Delta に直接書けるのは append と complete。update に当たることは `foreachBatch` の MERGE でする。|出力モードとトリガーの選び方
+トリガー|trigger|ストリームをいつ動かすかの設定。`processingTime` は間隔ごとに動き続ける。||出力モードとトリガーの選び方
+availableNow||起動した時点である分を、必要なら小分けにして全部処理し、自分で止まるトリガー。|「1日1回でよい」「費用を抑えたい」が目印。`once` は非推奨。|出力モードとトリガーの選び方
+イベント時刻|event time|データが届いた時刻ではなく、出来事が起きた時刻。||ウォーターマークの仕組み
+ウォーターマーク|watermark|遅れてくるデータをどこまで待つかの期限。見た中で一番新しいイベント時刻から、待つ長さを引いて決まる。|目印は「状態が増え続けてメモリ不足」。期限内の遅れは必ず処理し、過ぎた分は保証しない。|ウォーターマークの仕組み
+状態|state|集計・結合・重複除去のために、ストリームが覚えておく途中経過。|complete モードでは、ウォーターマークがあっても捨てない。|ウォーターマークの仕組み
+dropDuplicatesWithinWatermark||同じキーのデータを、待つ長さの中で1件にする関数。|時刻の列を入れない `dropDuplicates` は、キーをずっと覚え続けて状態が増える。|重複した注文の除き方
+foreachBatch||マイクロバッチごとに自分の関数を呼び、1回分をふつうの DataFrame として扱う仕組み。|ストリームから Delta に MERGE したいときの答え。|foreachBatchの使い方
+MERGE|MERGE INTO / upsert|キーが合う行は更新し、無ければ追加する書き込み。条件つきの削除もできる。|元の2行以上が先の1行に合うと失敗しうる。先にキーごとに1行へ絞る。|foreachBatchの使い方
+ストリームと静的テーブルの結合|stream-static join|届いた行を、置いてあるテーブルのそのときの最新版とつなぐ結合。|状態を持たないので、ウォーターマークは要らない。|ストリーム結合の仕組み
+ストリーム同士の結合|stream-stream join|届き続けるデータ同士の結合。相手を待つため、両方の行を状態に持つ。|状態を消すには、両側のウォーターマークと時刻の範囲の条件が要る。外部結合では必須。|ストリーム結合の仕組み
+Lakeflow pipelines|宣言型パイプライン / 旧 Delta Live Tables（DLT）|欲しいテーブルを書くと、実行の順番・再試行・チェックポイントを任せられる仕組み。|細かい制御や複雑な処理を自分で決めたいなら Structured Streaming を直接書く。|宣言型パイプラインの使い方
+Triggered と Continuous|pipeline mode|パイプラインの動かし方。Triggered は今ある分を処理して止まり、Continuous は動き続ける。|Continuous は遅れが小さい代わりに費用が高い。|宣言型パイプラインの使い方
+フルリフレッシュ|full refresh|テーブルの中身とチェックポイントを消し、元データから全部読み直すこと。|元にもう残っていないデータは戻らない。|宣言型パイプラインの使い方
+ストリーミングテーブル|streaming table|入力の各行を1回だけ処理して足していくテーブル。追記だけの元データに向く。|処理済みの行は計算し直さない。結合相手があとで変わっても反映されない。|ストリーミングテーブルとMVの違い
+マテリアライズドビュー|materialized view / MV|クエリの結果を保存し、更新のたびに元データの今の状態に合わせるビュー。|元の行が更新・削除される集計や結合ならこちら。ミリ秒の遅れを求める場面には向かない。|ストリーミングテーブルとMVの違い
+skipChangeCommits||ストリームの元の Delta テーブルで、更新や削除のあったコミットを飛ばして読む設定。|エラーは止まるが、変更は下流に伝わらない。|ストリーミングテーブルとMVの違い
+AUTO CDC|旧 APPLY CHANGES|変更の記録を、順番の列で正しく並べてテーブルに反映する機能。SCD Type 1 と Type 2 を選べる。|目印は「変更が順番どおりに届かない」。`KEYS` と `SEQUENCE BY` が必須。型を書かないと Type 1。|AUTO CDCの使い方
+AUTO CDC FROM SNAPSHOT||変更の記録が無く、全件のコピーしかないときに、差を取って反映する機能。|コピーとコピーの間で起きた途中の変更は分からない。|AUTO CDCの使い方
+Python モジュール|module / `.py`|使い回す関数を置く Python のファイル。`import` で読む。|`%run` は別のノートブックを丸ごと実行する。.py の読み込みには使わない。|Pythonモジュールとライブラリ管理
+wheel|`.whl`|Python の部品を、入れるだけで使える形にまとめたファイル。||Pythonモジュールとライブラリ管理
+%pip||そのノートブックだけにライブラリを入れる命令。版は `==` で固定するのがおすすめ。|最初から入っている物の版を変えたら `dbutils.library.restartPython()`。|Pythonモジュールとライブラリ管理
+UDF|user-defined function|自分で作る関数。組み込み関数で書けない処理に使う。|速さの順は、組み込み関数と SQL UDF、pandas UDF、Python UDF。まず組み込み関数を探す。|UDFの種類と選び方
+pandas UDF|vectorized UDF|Apache Arrow でデータをまとめて渡し、列ごとに計算する Python の関数。|Python のライブラリが要り、1行ずつの Python UDF では遅いとき。|UDFの種類と選び方
+Unity Catalog の関数|UC function|カタログに登録し、権限を付けて皆で使える関数。|ノートブックで定義した UDF はそのセッションだけ。使う人には `EXECUTE` などが要る。|UDFの種類と選び方
+Lakeflow Jobs|旧 Workflows|ノートブック・SQL・パイプラインなどのタスクを、順番を決めて自動で動かす仕組み。||Lakeflow Jobsの分岐とループ
+If/else condition||条件の結果で、後ろに動かすタスクを分けるタスク。|`==` と `!=` は文字として比べる。`12.0 == 12` は false。|Lakeflow Jobsの分岐とループ
+For each||配列の要素ごとに、中のタスクを1つくり返すタスク。|「対象が増えるたびにタスクを足している」が目印。|Lakeflow Jobsの分岐とループ
+Run if||前のタスクの結果がどうなったら動くかの条件。既定は All succeeded。|失敗しても必ず後片付けをするなら All done。|Lakeflow Jobsの分岐とループ
+タスクの値|task values|タスクから後ろのタスクへ渡す小さな値。`dbutils.jobs.taskValues.set` で置く。|受け取りは `{{tasks.名前.values.キー}}`。大きなデータはテーブルで渡す。|Lakeflow Jobsの分岐とループ
+単体テストと統合テスト|unit / integration test|単体テストは関数1つの中身を、統合テストはつないだ流れ全体を確かめる。||データパイプラインのテスト
+assertDataFrameEqual||2つの DataFrame の中身とスキーマが同じかを確かめる関数。|行の順番は既定では見ない。見るなら `checkRowOrder=True`。|データパイプラインのテスト
+assertSchemaEqual||列の名前・型・並びだけを比べる関数。|値は比べない。|データパイプラインのテスト
+DataFrame.transform||DataFrame を受け取って返す関数を、つなげて呼ぶ書き方。|処理を小さな関数に分けると、単体テストしやすい。|データパイプラインのテスト
+# データの取り込み|12%
+Auto Loader|`cloudFiles`|クラウドの保存場所に届いた新しいファイルだけを取り込む仕組み。|「ファイルが届き続ける」が目印。業務データベースの変更なら Lakeflow Connect。|Auto Loaderの使い方
+directory listing と file events|file detection mode|Auto Loader が新しいファイルを見つける方法。一覧を取る方法（既定）と、保存場所の通知を使う方法。|ファイルが増えて一覧が遅いなら file events。|Auto Loaderの使い方
+schemaLocation|`cloudFiles.schemaLocation`|Auto Loader が推論した列の情報を残す場所。|スキーマを推論するなら必須。|Auto Loaderのスキーマ進化
+スキーマ進化|schema evolution / `schemaEvolutionMode`|新しい列が来たときの動き方。主なものは `addNewColumns`・`rescue`・`failOnNewColumns`・`none` の4つ。|`addNewColumns` は列を足して一度止まり、再開すると続く。`rescue` は止まらず別の列に残す。`none` は捨てる。|Auto Loaderのスキーマ進化
+rescued data column|`_rescued_data`|スキーマに無い列や、型に合わない値を JSON で残しておく列。|「止めずに、値も失いたくない」が目印。|Auto Loaderのスキーマ進化
+schemaHints|`cloudFiles.schemaHints`|推論に任せつつ、分かっている列の型だけを指定する設定。|全部の列を自分で決めるなら `.schema()`。|Auto Loaderのスキーマ進化
+COPY INTO||保存場所のファイルをテーブルに取り込む SQL。取り込み済みのファイルは飛ばす。||Lakeflow Jobsの分岐とループ
+メッセージバス|message bus / Kafka|出来事を次々に受け取り、読む側へ流す仕組み。代表は Apache Kafka。||Kafkaからのデータ取り込み
+トピックとオフセット|topic / offset|トピックは出来事の入れ物。オフセットは、その中のどこまで読んだかを表す番号。|`startingOffsets` は最初の起動だけ効く。再開はチェックポイントの続きから。|Kafkaからのデータ取り込み
+from_json||JSON の文字列を、型の付いた列に変える関数。|Kafka の `key` と `value` は binary。先に文字列へ `cast` する。|Kafkaからのデータ取り込み
+CDC|change data capture / 変更データキャプチャ|元のデータベースの追加・更新・削除だけを取り出す考え方。|Change Data Feed は Delta テーブルの変更を読む機能。名前が似ているが別物。|Lakeflow Connectの使い方
+Lakeflow Connect||業務データベースや SaaS からの取り込みを、用意されたコネクタで作る機能。|「SQL Server や MySQL の変更を続けて取り込む」が目印。|Lakeflow Connectの使い方
+取り込みゲートウェイ|ingestion gateway|元のデータベースからスナップショットと変更ログを抜き出し、ステージングに置き続ける部品。|標準の形では動かし続ける。テーブルへの反映は取り込みパイプラインの役目。|Lakeflow Connectの使い方
+Lakehouse Federation|クエリフェデレーション|外のデータベースを、写さずにその場で問い合わせる機能。読み取り専用。|1回だけの集計や試作に向く。量が多くくり返し使うなら取り込む。|Lakehouse Federation
+connection と foreign catalog||connection は外のデータベースの場所と認証情報。foreign catalog はそのデータベースを映すカタログ。||Lakehouse Federation
+pushdown|プッシュダウン|絞り込みなどの処理を外のデータベース側で済ませ、送られる行を減らすこと。||Lakehouse Federation
+OpenSharing|旧 Delta Sharing|組織の外に、写しを送らず読み取り専用でデータを見せる仕組み。|相手が Databricks を使っていなくても渡せる。|OpenSharingでのデータ共有
+share と recipient||share は共有する物をまとめた入れ物。recipient は受け取る相手。`GRANT SELECT ON SHARE` で渡す。||OpenSharingでのデータ共有
+Clean Rooms|クリーンルーム|互いの生データを見せずに、承認したノートブックで一緒に分析する場所。|参加者は全員 Databricks が要る。生データを見せてよいなら OpenSharing。|OpenSharingでのデータ共有
+# データの加工と品質|12%
+ウィンドウ関数|window function|行を残したまま、区切りの中で順位・累計・前の行との差などを出す関数。|`GROUP BY` は1まとまりを1行にする。ほかの列も残したいならウィンドウ関数。|ウィンドウ関数の使い方
+ROW_NUMBER・RANK・DENSE_RANK||順位を付ける3つの関数。ROW_NUMBER は必ず違う番号、RANK は同点の次が飛び、DENSE_RANK は飛ばない。|キーごとに最新の1行だけ残すなら ROW_NUMBER。|ウィンドウ関数の使い方
+QUALIFY||ウィンドウ関数の結果で行を絞る句。|`WHERE` の中にウィンドウ関数は書けない。|ウィンドウ関数の使い方
+LEFT SEMI と LEFT ANTI|semi join / anti join|SEMI は右に相手がいる左の行、ANTI は相手がいない左の行だけを残す結合。|右の列は付かず、左の行も増えない。|JOINで行が重複する原因
+<=>|NULL-safe equal / `eqNullSafe`|NULL 同士も等しいとみなす比較。|ふつうの `=` では、NULL 同士は結合されない。|JOINで行が重複する原因
+expectations|データ品質のルール|パイプラインのテーブルに付け、1行ずつ条件を確かめる仕組み。|`EXPECT` だけなら残して数える。`DROP ROW` は捨てる。`FAIL UPDATE` は更新を止める。|expectationsの使い方
+隔離|quarantine|条件に合わない行を捨てず、別のテーブルに分けて残す作り方。|専用の動きは無い。印の列や逆の条件で分ける。「あとで調べたい」が目印。|expectationsの使い方
+VARIANT||形の決まっていない JSON などを、速く読める形で入れる型。|形が変わるなら VARIANT、形が決まっているなら STRUCT、元の文字を正確に残すなら文字列。|VARIANT型の使い方
+parse_json と try_parse_json||JSON の文字列を VARIANT に変える関数。|壊れた JSON が来たとき、`parse_json` はエラー、`try_parse_json` は NULL。|VARIANT型の使い方
+variant_get|`:` と `::`|VARIANT から、道と型を指定して値を取り出す関数。`列:項目::型` とも書ける。|項目が無ければ NULL。型に変えられなければエラーで、NULL にしたいなら `try_variant_get`。|VARIANT型の使い方
+variant_explode||VARIANT の中の配列や項目を、1つずつの行に広げる関数。||VARIANT型の使い方
+ai_query||SQL の中から AI モデルを呼ぶ関数。モデル・頼む文・出力の形を自分で決められる。|分類や要約など、専用の関数（`ai_classify` など）で足りるならそちらが先。|データ加工の試験対策
+# 監視とアラート|10%
+システムテーブル|system tables|使用量・ジョブの実行・監査などの記録がたまる、`system` カタログのテーブル。|アカウントやリージョンをまたぐ分析向け。リアルタイムの監視には向かない。|システムテーブルでの費用分析
+system.billing.usage||使った DBU の記録。`list_prices` とつなぐと費用が出る。|汎用コンピュートで動かしたジョブには `job_id` が入らない。|システムテーブルでの費用分析
+system.access.audit||誰が、いつ、何をしたかの監査ログ。|「誰がテーブルを消したか」が目印。|システムテーブルでの費用分析
+DBU|Databricks Unit|処理した量を表す、料金の単位。|クラシックは、別にクラウド会社へ機械の代金を払う。|コンピュートの選び方
+イベントログ（パイプライン）|event log / `event_log()`|パイプラインの進み具合・品質・エラーなどの記録。|「パイプラインで何行捨てたか」が目印。`flow_progress` を見る。|パイプラインのイベントログ
+ジョブの通知|job notifications|開始・成功・失敗・時間超過などを、メールや Slack に知らせる設定。|データの中身がおかしいことは知らせない。それはアラートの役目。|ジョブの監視と通知
+Duration warning と Timeout||Warning は想定の時間を超えたと知らせるだけ。Timeout は最大の時間を超えた実行を終わらせる。||ジョブの監視と通知
+Lakehouse アラート|Databricks SQL alerts|決めた時刻に SQL を流し、結果が条件に合えば知らせる機能。|目印は「ジョブは成功なのに、売上が0円」。`SUM` は対象が0件だと NULL なので `COALESCE` で0にする。|Lakehouseアラートの使い方
+# コストと性能|15%
+データスキッピング|data skipping|ファイルごとの最小・最大などの統計を見て、関係ないファイルを読み飛ばすこと。|近い値が同じファイルに集まっているほど効く。|Liquid Clustering
+Liquid Clustering|`CLUSTER BY`|よく絞り込む列の近い値を、同じファイルに集める並べ方。パーティションと ZORDER の置き換え。|キーは最大4つで、あとから変えられる。値の種類が多い列や、絞り方が変わるテーブルに向く。|Liquid Clustering
+CLUSTER BY AUTO|自動 Liquid Clustering|検索の実績から、クラスタリングの列を自動で選ぶ機能。|マネージドテーブルと、予測的最適化が条件。|Liquid Clustering
+パーティション（テーブル）|`PARTITIONED BY`|列の値ごとに保存先を分ける方法。値の種類が少ない列に向く。|1TB 未満では使わない。1つが 1GB 以上になることが目安。|Liquid Clustering
+ZORDER|`OPTIMIZE … ZORDER BY`|複数の列の近い値をまとめて並べる、以前からの方法。|新しいテーブルは Liquid Clustering。両方は一緒に使えない。|Liquid Clustering
+OPTIMIZE||小さいファイルをまとめるコマンド。Liquid Clustering のテーブルでは並べ直しもする。|OPTIMIZE はまとめる、VACUUM は消す。|Liquid Clustering
+予測的最適化|predictive optimization|OPTIMIZE・VACUUM・ANALYZE を、必要なときに自動で流す機能。|対象は Unity Catalog のマネージドテーブルだけ。|マネージドテーブルと外部テーブル
+小さいファイル問題|small files|細かいファイルが増えすぎて、読むのが遅くなること。|直し方は予測的最適化か OPTIMIZE。|Liquid Clustering
+削除ベクトル|deletion vectors|変わった行に印だけを付け、ファイル全体の書き直しを避ける仕組み。|「数行の更新で大量のファイルを書き直す」が目印。対応していない道具では読めなくなる。|削除ベクトルの仕組み
+Change Data Feed|CDF / `table_changes`|Delta テーブルの版と版の間で、どの行がどう変わったかを読む機能。|「変わった行だけを下流に反映したい」が目印。更新は前の値と後の値の2行で出る。|Change Data Feed
+行追跡|row tracking|行に変わらない ID を付け、変更を追えるようにする Delta の機能。||Change Data Feed
+クエリプロファイル|query profile|SQL の処理ごとに、時間・行数・メモリを見る画面。|サーバーレスや SQL ウェアハウスで遅いときはここ。|クエリプロファイルの見方
+Spark UI||クラシックのクラスタで、ジョブ・ステージ・タスクの様子を見る画面。|サーバーレスでは使えない。|データスキューとスピルの対処
+データスキュー|data skew / 偏り|一部のキーにデータが集まり、少しのタスクだけが長引くこと。|タスク時間の最大が、75パーセンタイルより50%以上長ければ疑う。|データスキューとスピルの対処
+スピル|spill|メモリに入りきらないデータを、ディスクに書き出すこと。|直し方は、読む行と列を減らす・分割を増やす・メモリを増やす。|データスキューとスピルの対処
+AQE|Adaptive Query Execution|実行の途中で実際のデータ量を見て、計画を直す Spark の機能。既定で有効。|結合の偏りは自動で分けることがある。効かない偏りは先に集計するかソルトを使う。|データスキューとスピルの対処
+ソルト|salting|偏ったキーに乱数の番号を付けて分け、2段で集計するやり方。||データスキューとスピルの対処
+ブロードキャスト結合|broadcast join|小さいテーブルを全部のワーカーに配り、大きいほうをシャッフルせずにつなぐ結合。||Sparkの分散処理の仕組み
+結合の爆発|exploding join|つなぐキーが重なり、読んだ行よりずっと多い行が出る結合。|直すのは結合の条件。`DISTINCT` で消しても原因は残る。|クエリプロファイルの見方
+ディスクキャッシュ|disk cache|保存場所から読んだファイルの写しを、ワーカーのディスクに置く仕組み。|「同じデータを、違うクエリでくり返し読む」が目印。クラスタが止まると消える。|コストと性能の試験対策
+結果のキャッシュ|query result cache|SQL ウェアハウスで、クエリの結果そのものを取っておく仕組み。|「同じクエリをくり返す」が目印。元のテーブルが変わると無効になる。|コストと性能の試験対策
+# セキュリティ|8%
+ACL|access control list|ジョブ・ノートブック・コンピュートなど、ワークスペースの物を使う権限の設定。|テーブルなどのデータの権限は Unity Catalog の `GRANT`。|ACLと最小権限の設定
+最小権限|least privilege|仕事に足りる一番小さい権限だけを渡す考え方。||ACLと最小権限の設定
+CAN MANAGE RUN||ジョブの実行・再実行・取り消しができる権限。設定は変えられない。|「再実行だけしてほしい」が目印。見るだけなら CAN VIEW。|ACLと最小権限の設定
+サービスプリンシパル|service principal|人ではなく、自動の処理のための ID。|本番のジョブはこの ID で動かす。担当者が辞めても止まらない。|ACLと最小権限の設定
+Run as||ジョブがデータに触れるときに使う ID の設定。|「今すぐ実行」を押した人の権限ではなく、Run as の権限で動く。|ACLと最小権限の設定
+行フィルター|row filter|読む人によって、見える行を絞る関数。`SET ROW FILTER` でテーブルに付ける。|関数が FALSE か NULL を返した行は出ない。|行フィルターと列マスク
+列マスク|column mask|読む人によって、列の値を隠して返す関数。`SET MASK` で列に付ける。|隠すのは読むとき。保存された元の値は変わらない。|行フィルターと列マスク
+動的ビュー|dynamic view|読む人を調べて、見せる行や値を変えるビュー。|加工や結合をした形を、元のテーブルを読めない人に渡すとき。|行フィルターと列マスク
+is_account_group_member||今読んでいる人が、アカウントのグループに入っているかを返す関数。||行フィルターと列マスク
+ABAC|attribute-based access control|管理タグなどの属性に合わせて、フィルターやマスクを自動で効かせる仕組み。`CREATE POLICY` で方針を作る。|「多くのテーブル」「今後増えるテーブルにも」が目印。1つのテーブルだけなら直接付ける。|ABACと管理タグ
+管理タグ|governed tag|使える値と、付けてよい人をアカウント全体で決めたタグ。|ABAC の方針で使えるのは管理タグ。テーブルのタグは列に受け継がれない。|ABACと管理タグ
+Data Classification||個人情報らしい列を自動で見つけ、タグを付けられる機能。||匿名化と仮名化の違い
+PII|personally identifiable information|名前・メールアドレス・電話番号など、個人を特定できる情報。||匿名化と仮名化の違い
+仮名化|pseudonymization|別に持つ情報が無ければ、誰か分からない形に置き換えること。|鍵や対応表があれば戻せたり照合できたりするので、まだ個人データとして扱う。|匿名化と仮名化の違い
+匿名化|anonymization|どんな現実的な方法でも、個人に結び付かない形にすること。|ハッシュにしただけでは匿名化ではない。|匿名化と仮名化の違い
+ハッシュ化|hashing / `sha2`|値を、逆算できない文字列に変えること。同じ値は同じ結果になる。|候補を全部計算すれば当てられる。秘密の値（ソルトや鍵）を混ぜる。|匿名化と仮名化の違い
+トークン化|tokenization|元の値から計算していない別の値に置き換え、対応表を別に守る方法。|「許可された人だけは元に戻したい」が目印。|匿名化と仮名化の違い
+抑制と一般化|suppression / generalization|抑制は値を消すこと。一般化は、生年月日を年代にするように粗くすること。||匿名化と仮名化の違い
+REORG … APPLY (PURGE)||削除ベクトルで印を付けた行を、今のファイルから実際に除くコマンド。|個人データを物理的に消す順は DELETE → REORG → 保持期間を待つ → VACUUM。|個人データの削除とVACUUM
+# ガバナンス|5%
+Unity Catalog||データ・関数・権限・共有などを、まとめて管理する仕組み。||Unity Catalogの権限の継承
+カタログ・スキーマ・テーブル|three-level namespace|データの3階層。`catalog.schema.table` と書く。その上にメタストアがある。||マネージドテーブルと外部テーブル
+権限の継承|privilege inheritance|上の階層に付けた権限が、中の物に自動で効くこと。|あとから作った物にも効く。メタストアに付けた権限は、原則として下へ伝わらない。|Unity Catalogの権限の継承
+USE CATALOG と USE SCHEMA||カタログとスキーマの中に入る権限。これだけではデータは読めない。|テーブルを読むには、この2つと `SELECT` の3つが全部要る。|Unity Catalogの権限の継承
+MANAGE||権限の付け外し・持ち主の変更・削除ができる権限。|データを読む権限は自動では付かない。`ALL PRIVILEGES` にも含まれない。|ガバナンスの試験対策
+BROWSE||データは見せずに、名前・説明・タグだけを見つけられるようにする権限。|「中身は見せずに、あることを知らせたい」が目印。|Unity Catalogの権限の継承
+タグとコメント|tag / comment|タグは分類のためのキーと値。コメントは説明の文。どちらもデータを探すときに効く。|タグは平文で保存されるので、個人情報を書かない。|ABACと管理タグ
+SHOW GRANTS||対象に効いている権限を、受け継いだ物も含めて一覧にするコマンド。|REVOKE したのにまだ読めるときは、上の階層の権限を疑う。|ガバナンスの試験対策
+# デバッグとデプロイ|10%
+修復実行|Repair run|失敗したタスクと、その後ろだけを動かし直す機能。パラメータも上書きできる。|タスクは最初から動くので、追記だと二重になりうる。タスクの追加や依存の変更をすると修復できない。|ジョブの修復実行
+Run now||ジョブを今すぐ、新しい実行として動かすこと。|成功したタスクも含めて最初から。途中からやり直すなら修復実行。|デバッグとデプロイの試験対策
+バックフィル|backfill|過去の期間を区切り、日付などの値を変えながら何回も流すこと。|ジョブが日付などのパラメータを受け取れることが前提。|デバッグとデプロイの試験対策
+Declarative Automation Bundles|旧 Databricks Asset Bundles（DAB）|コードとジョブなどの定義をファイルにまとめ、同じ形で各環境に配る仕組み。|コードもジョブの設定も配るならこれ。画面で直した内容は、次に配ると消える。|Bundlesでのジョブのデプロイ
+databricks.yml||バンドルの中心になる設定ファイル。必ず1つ置く。||Bundlesでのジョブのデプロイ
+targets||開発・本番など、配る先ごとの違いを書く所。`-t` で選ぶ。|環境で変わる値は `variables` に置き、`${var.名前}` で使う。|Bundlesでのジョブのデプロイ
+bundle validate・deploy・run|`databricks bundle`|validate は設定の確認、deploy は配る、run は動かす。|deploy しただけではジョブは動かない。|Bundlesでのジョブのデプロイ
+mode: development と production||配り方の型。development は名前に印を付け、スケジュールを止める。production は Git のブランチなどを確かめる。|「開発に配ったのに予定どおり動かない」は正常。|Bundlesでのジョブのデプロイ
+Git フォルダ|旧 Repos|Git のリポジトリを、ワークスペースの中で開いて編集・コミットできるフォルダ。|配れるのはコードだけ。ジョブの設定は入らない。|GitフォルダとCI/CD
+CI/CD||変更のたびに自動でテストし、通ったものを自動で配る進め方。||GitフォルダとCI/CD
+ワークロード ID フェデレーション|OIDC|GitHub などが出す短い間だけの証明で、Databricks に入る方法。|長く使えるトークンを置かなくてよい。|GitフォルダとCI/CD
+コンピュートの Event log||クラスタの起動・増減・ワーカーの消失などの記録。|エグゼキューターが消えたら、まずここを見る。パイプラインのイベントログとは別物。|デバッグとデプロイの試験対策
+スポットインスタンス|spot instance|安い代わりに、クラウド会社に途中で回収されることがある機械。|遅れてもよい処理のワーカーに使う。ドライバーはオンデマンドにする。|コンピュートの選び方
+# データモデリング|5%
+次元モデル|dimensional model|出来事のテーブルと切り口のテーブルに分ける、分析向けの設計。||ファクトとディメンションの設計
+ファクトテーブル|fact table|注文や支払いなどの出来事と、測った数字を入れるテーブル。||ファクトとディメンションの設計
+ディメンションテーブル|dimension table|客・商品・店・日付など、分ける切り口を入れるテーブル。||ファクトとディメンションの設計
+粒度|grain|ファクトの1行が何を表すか。最初に決める。|1つのファクトに違う粒度を混ぜない。注文の送料を明細の行に写すと、二重に数える。|ファクトとディメンションの設計
+スタースキーマ|star schema|ファクトを中心に、周りのディメンションを直接つなぐ形。|ディメンションをさらに細かく分けた形がスノーフレーク。|ファクトとディメンションの設計
+SCD Type 1 と Type 2|slowly changing dimension|変わる属性の残し方。Type 1 は上書きし、Type 2 は行を足して履歴と有効期間を残す。|「注文したときの住所で集計したい」なら Type 2。|ファクトとディメンションの設計
+サロゲートキー|surrogate key|元のシステムの番号とは別に、行を見分けるために付ける意味の無い番号。|Type 2 では同じ客が複数行になるので、客の番号だけでつなぐと二重になる。|ファクトとディメンションの設計
+主キー・外部キーの制約|PRIMARY KEY / FOREIGN KEY|行を見分ける列と、ほかのテーブルを指す列の宣言。|Databricks では情報だけで、重複は防いでくれない。|ファクトとディメンションの設計
+ゴールド層|medallion architecture|生データのブロンズ、整えたシルバー、使う形にしたゴールドの3段の最後。次元モデルや集計はここに作る。||データパイプラインの全体像
+メトリックビュー|metric view|指標の計算式と切り口を分けて登録するビュー。読むときに切り口を選べる。|「部署ごとに利益率の数字が違う」が目印。指標は `MEASURE()` で読む。|メトリックビューの使い方
+メジャーとフィールド|measures / fields（dimensions）|メジャーは指標の計算式。フィールドは分ける・絞るための列。||メトリックビューの使い方
+</script>
+<script type="text/plain" id="tree">
+@take|取り込む|flow|外にあるデータを、自分のテーブルに入れる
+? ファイルが届き続ける|新しいファイルの見つけ方を選び、入れた分は飛ばす。|Auto Loader ; directory listing と file events ; COPY INTO
+? 知らない列がやって来た|schemaLocation に覚えた列を残し、違う列が来たときの動きをスキーマ進化で決める。|schemaLocation ; スキーマ進化 ; rescued data column ; schemaHints
+? 出来事が次々に流れてくる|トピックから続きを読み、中の文字列を from_json で列に直す。|メッセージバス ; トピックとオフセット ; from_json
+? 業務データベースの変更を写し続けたい|考え方が CDC、それを部品で作れるのが Lakeflow Connect。変更を抜き出す所がゲートウェイ。|CDC ; Lakeflow Connect ; 取り込みゲートウェイ
+? 写さずに、その場で読みたい|connection でつなぎ、foreign catalog として見せる。絞り込みは相手側で済ませる。|Lakehouse Federation ; connection と foreign catalog ; pushdown
+@stream|続きだけ処理する|flow|届き続けるデータを、済んだ所の続きから処理する
+? どういう仕組み？|増え続けるテーブルとして読み、小分けにして処理する。|Structured Streaming ; マイクロバッチ
+? 途中で落ちたら？|チェックポイントから続きをやり直す。やり直しても二重にならない性質が冪等。|チェックポイント ; exactly-once と at-least-once ; 冪等
+? いつ動かし、どの行を書く？|「いつ」がトリガー、「どの行」が出力モード。|トリガー ; availableNow ; 出力モード
+? 遅れて届く分を、いつまで待つ？|起きた時刻で数えると途中経過（状態）がたまる。ウォーターマークの期限で捨てる。|イベント時刻 ; 状態 ; ウォーターマーク ; dropDuplicatesWithinWatermark
+? 前に書いた行を直したい|小分けの1回分を foreachBatch で受け取り、その中で MERGE する。|foreachBatch ; MERGE
+? ほかのデータとつなぎたい|相手が置いてあるテーブルなら覚えなくてよい。相手も届き続けるなら、両方を覚えて待つ。|ストリームと静的テーブルの結合 ; ストリーム同士の結合
+@pipe|任せて組む|flow|順番・やり直し・記録を、パイプラインに任せる
+? 何を任せられる？|欲しいテーブルを書けば、動かす順番と再試行を引き受けてくれる。|Lakeflow pipelines ; Triggered と Continuous ; フルリフレッシュ
+? どちらのテーブルで作る？|足されるだけならストリーミングテーブル、元の行が変わるならマテリアライズドビュー。|ストリーミングテーブル ; マテリアライズドビュー ; skipChangeCommits
+? 変更の記録を正しい順で反映したい|変更の記録があれば AUTO CDC、全件のコピーしか無ければ FROM SNAPSHOT。|AUTO CDC ; AUTO CDC FROM SNAPSHOT
+? おかしな行が混ざる|expectations で確かめ、あとで調べたい行は隔離する。|expectations ; 隔離
+@shape|加工する|flow|必要な行と列の形に整える
+? 行を残したまま、順位や最新を出したい|ウィンドウ関数で番号を付け、QUALIFY で絞る。|ウィンドウ関数 ; ROW_NUMBER・RANK・DENSE_RANK ; QUALIFY
+? テーブルどうしをつなぐ|行を増やさず「いる・いない」だけ見る結合もある。キーが重なると行が爆発する。|LEFT SEMI と LEFT ANTI ; <=> ; 結合の爆発
+? 形の決まっていない JSON を扱う|parse_json で VARIANT に入れ、variant_get で取り出し、配列は explode で行に広げる。|VARIANT ; parse_json と try_parse_json ; variant_get ; variant_explode
+? 組み込みの関数で足りない|まず組み込み。次に UDF を選ぶ。皆で使うなら Unity Catalog に登録する。|UDF ; pandas UDF ; Unity Catalog の関数 ; ai_query
+@model|使う形に設計する|flow|見る人が、迷わず同じ数字を出せる形にする
+? どんなテーブルに分ける？|ゴールド層で、出来事（ファクト）と切り口（ディメンション）に分ける。先に1行の意味（粒度）を決める。|ゴールド層 ; 次元モデル ; 粒度 ; ファクトテーブル ; ディメンションテーブル ; スタースキーマ
+? 客の住所が変わったら？|履歴を残すと同じ客が何行にもなる。だから行ごとの番号（サロゲートキー）が要る。|SCD Type 1 と Type 2 ; サロゲートキー ; 主キー・外部キーの制約
+? 部署ごとに数字が違う|計算式をメトリックビューに1つだけ登録する。|メトリックビュー ; メジャーとフィールド
+@delta|データの置き場|base|テーブルは「ファイル＋記録」でできている
+? テーブルの正体は？|Parquet のファイルに記録（ログ）を付けたものが Delta Lake。ログに載ったファイルだけが中身。|Delta Lake ; トランザクションログ
+? 前の姿を見たい、戻したい|記録が残っているから前の版を読める。ただし VACUUM で消したファイルの版には戻れない。|タイムトラベル ; RESTORE ; UNDROP TABLE ; VACUUM
+? 変わった行だけ知りたい|タイムトラベルは「その時の姿」、Change Data Feed は「変わった行」。|Change Data Feed ; 行追跡
+? ファイルの置き場所をだれが見る？|任せるのがマネージド、自分で決めるのが外部。DROP したときのデータの行方が違う。|マネージドテーブル ; 外部テーブル
+@compute|計算する場所|base|データを読み書きする機械を選ぶ
+? どれを選ぶ？|人が触るか、ジョブか、SQL か。まずサーバーレスから考える。|サーバーレスコンピュート ; all-purpose compute ; jobs compute ; SQL warehouse
+? 速さと値段の釣り合い|急ぐか、途中で止まってもよいかで決める。|DBU ; パフォーマンスモード ; スポットインスタンス
+? Spark はどう手分けする？|ドライバーが配り、パーティションごとに1タスク。キーを集め直すシャッフルでステージが分かれる。|ドライバーとエグゼキューター ; パーティション（Spark） ; ジョブ・ステージ・タスク（Spark） ; シャッフル
+@job|自動で動かす|around|作った処理を、順番どおり毎日動かす
+? 順番と分かれ道を決める|ジョブの中で、条件で分ける・くり返す・失敗しても動かすを選ぶ。|Lakeflow Jobs ; If/else condition ; For each ; Run if ; タスクの値
+? 失敗した、過去の分も流したい|途中からなら修復実行、最初からなら Run now、過去の期間ならバックフィル。|修復実行 ; Run now ; バックフィル
+@watch|見張る|around|止まったこと、数字がおかしいことに気づく
+? 止まった、長すぎる|失敗や遅れは通知で知る。機械が消えたなら Event log を見る。|ジョブの通知 ; Duration warning と Timeout ; コンピュートの Event log
+? 成功したのに中身がおかしい|ジョブの通知では気づけない。結果の値を見るアラートか、捨てた行の記録を見る。|Lakehouse アラート ; イベントログ（パイプライン）
+? 費用と操作の記録を調べたい|どちらも system カタログのテーブルを SQL で読む。|システムテーブル ; system.billing.usage ; system.access.audit
+@fast|速く安くする|around|読む量・動かす量・偏りを減らす
+? 遅い原因を見つける|サーバーレスと SQL ウェアハウスはクエリプロファイル、クラシックのクラスタは Spark UI。|クエリプロファイル ; Spark UI
+? 読むファイルを減らす|近い値を同じファイルに集めるほど、読み飛ばしが効く。今の標準が Liquid Clustering。|データスキッピング ; Liquid Clustering ; CLUSTER BY AUTO ; パーティション（テーブル） ; ZORDER
+? ファイルの手入れ|細かいファイルは OPTIMIZE でまとめる。それを自動で流すのが予測的最適化。|小さいファイル問題 ; OPTIMIZE ; 予測的最適化 ; 削除ベクトル
+? 一部のタスクだけ長い、メモリがあふれる|偏り（スキュー）はまず AQE が分ける。だめならソルト。小さい相手なら配って、シャッフルを避ける。|データスキュー ; AQE ; ソルト ; スピル ; ブロードキャスト結合
+? 同じ物を何度も読む|ファイルの写しを使うか、答えそのものを使い回すか。|ディスクキャッシュ ; 結果のキャッシュ
+@safe|守る・見せる|around|見てよい人に、見てよい所だけ見せる
+? データを読む権限|上の階層に付けると下へ効く。読むには USE の2つと SELECT が要る。|Unity Catalog ; カタログ・スキーマ・テーブル ; USE CATALOG と USE SCHEMA ; 権限の継承 ; BROWSE ; MANAGE ; SHOW GRANTS
+? ジョブやノートブックを触る権限|データの権限とは別に、ACL で小さく渡す。|ACL ; CAN MANAGE RUN ; 最小権限
+? ジョブは、だれの権限で動く？|押した人ではなく Run as の権限。本番は人ではないサービスプリンシパルにする。|Run as ; サービスプリンシパル
+? 人によって見える所を変えたい|行を絞るか、列を隠すか、加工した形で渡すか。|行フィルター ; 列マスク ; 動的ビュー ; is_account_group_member
+? テーブルが多くて付けきれない|列に管理タグを付け、タグを目印に ABAC でまとめて効かせる。|タグとコメント ; 管理タグ ; ABAC ; Data Classification
+? 個人が分からない形にしたい|戻せる・照合できるなら仮名化で、まだ個人データ。ハッシュ化もトークン化もこちら側。|PII ; 仮名化 ; ハッシュ化 ; トークン化 ; 匿名化 ; 抑制と一般化
+? 個人データを本当に消したい|DELETE だけでは古いファイルに残る。印の付いた行を REORG で除き、最後に VACUUM。|REORG … APPLY (PURGE)
+? 会社の外に見せたい|読ませるだけなら OpenSharing、互いに生データを見せないなら Clean Rooms。|OpenSharing ; share と recipient ; Clean Rooms
+@ship|作って配る|around|直したコードを、確かめて本番へ運ぶ
+? コードと部品をそろえる|使い回す関数は .py に出し、配るときは wheel。版は環境か %pip で固定する。|Python モジュール ; wheel ; %pip ; サーバーレスの環境
+? 壊れていないか確かめる|小さな関数に分けると単体テストしやすい。期待した DataFrame と比べる。|DataFrame.transform ; 単体テストと統合テスト ; assertDataFrameEqual ; assertSchemaEqual
+? 同じ形で各環境に配る|Bundles がコードとジョブの設定をまとめて配る。環境ごとの違いは targets に書く。|Declarative Automation Bundles ; databricks.yml ; targets ; mode: development と production ; bundle validate・deploy・run
+? 変更のたびに自動で配る|Git に入れた変更をテストして、通ったら配る。長く使えるトークンは置かない。|Git フォルダ ; CI/CD ; ワークロード ID フェデレーション
+</script>
+<script>{
+const CH={"Delta Lakeの仕組み": "base.html#dep-delta-log", "マネージドテーブルと外部テーブル": "base.html#dep-managed", "Sparkの分散処理の仕組み": "base.html#dep-spark", "コンピュートの選び方": "base.html#dep-compute", "Auto Loaderの使い方": "ingest.html#dep-auto-loader", "Auto Loaderのスキーマ進化": "ingest.html#dep-schema", "Kafkaからのデータ取り込み": "ingest.html#dep-kafka", "Lakeflow Connectの使い方": "ingest.html#dep-connect", "Lakehouse Federation": "ingest.html#dep-federation", "データパイプラインの全体像": "stream.html#dep-stream-map", "ストリーム処理の基本": "stream.html#dep-stream-basic", "チェックポイントの仕組み": "stream.html#dep-streaming", "出力モードとトリガーの選び方": "stream.html#dep-output", "ウォーターマークの仕組み": "stream.html#dep-watermark", "重複した注文の除き方": "stream.html#dep-stream-dedup", "foreachBatchの使い方": "stream.html#dep-foreach-batch", "ストリーム結合の仕組み": "stream.html#dep-stream-joins", "パイプラインの仕上げと運用": "stream.html#dep-stream-finish", "宣言型パイプラインの使い方": "pipeline.html#dep-pipeline", "ストリーミングテーブルとMVの違い": "pipeline.html#dep-st-mv", "AUTO CDCの使い方": "pipeline.html#dep-auto-cdc", "expectationsの使い方": "pipeline.html#dep-expectations", "ウィンドウ関数の使い方": "transform.html#dep-window", "JOINで行が重複する原因": "transform.html#dep-join", "UDFの種類と選び方": "transform.html#dep-udf", "VARIANT型の使い方": "transform.html#dep-variant", "ファクトとディメンションの設計": "transform.html#dep-dimension", "メトリックビューの使い方": "transform.html#dep-metric-view", "Liquid Clustering": "tuning.html#dep-clustering", "削除ベクトルの仕組み": "tuning.html#dep-deletion-vector", "Change Data Feed": "tuning.html#dep-cdf", "クエリプロファイルの見方": "tuning.html#dep-profile", "データスキューとスピルの対処": "tuning.html#dep-spark-ui", "Unity Catalogの権限の継承": "security.html#dep-privilege", "ACLと最小権限の設定": "security.html#dep-acl", "行フィルターと列マスク": "security.html#dep-row-filter", "ABACと管理タグ": "security.html#dep-abac", "匿名化と仮名化の違い": "security.html#dep-anonymize", "個人データの削除とVACUUM": "security.html#dep-erase", "OpenSharingでのデータ共有": "security.html#dep-sharing", "Lakeflow Jobsの分岐とループ": "ops.html#dep-jobs", "ジョブの修復実行": "ops.html#dep-repair", "ジョブの監視と通知": "ops.html#dep-monitor", "パイプラインのイベントログ": "ops.html#dep-event-log", "Lakehouseアラートの使い方": "ops.html#dep-alert", "システムテーブルでの費用分析": "ops.html#dep-system-tables", "Pythonモジュールとライブラリ管理": "deploy.html#dep-project", "データパイプラインのテスト": "deploy.html#dep-test", "Bundlesでのジョブのデプロイ": "deploy.html#dep-bundles", "GitフォルダとCI/CD": "deploy.html#dep-cicd", "ストリーム処理の模擬問題": "exam.html#dep-mock-stream", "出力モードとトリガーの模擬問題": "exam.html#dep-mock2-stream", "パイプラインの模擬問題": "exam.html#dep-mock-dev", "UDFとジョブ設計の模擬問題": "exam.html#dep-mock2-dev", "データ取り込みの模擬問題": "exam.html#dep-mock-ingest", "スキーマ変更と連携の模擬問題": "exam.html#dep-mock2-ingest", "加工とモデリングの模擬問題": "exam.html#dep-mock-model", "集計とデータ品質の模擬問題": "exam.html#dep-mock2-transform", "次元モデルの模擬問題": "exam.html#dep-mock2-model", "監視とアラートの模擬問題": "exam.html#dep-mock-monitor", "ログと監視APIの模擬問題": "exam.html#dep-mock2-monitor", "コストと性能の模擬問題": "exam.html#dep-mock-cost", "テーブル最適化の模擬問題": "exam.html#dep-mock2-tables", "遅いクエリの診断の模擬問題": "exam.html#dep-mock2-query", "権限と保護の模擬問題": "exam.html#dep-mock-security", "個人情報と公開範囲の模擬問題": "exam.html#dep-mock2-privacy", "デプロイの模擬問題": "exam.html#dep-mock-deploy", "修復とBundlesの模擬問題": "exam.html#dep-mock2-release"};
+const $=i=>document.getElementById(i);
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fmt=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>');
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/`/g,'').replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+const doms=[],terms=[];
+for(const l of $('data').textContent.trim().split('\n')){
+ const f=l.split('|');
+ if(l.startsWith('# '))doms.push({n:f[0].slice(2),p:f[1]});
+ else terms.push({i:terms.length,d:doms.length-1,n:f[0],a:f[1],m:f[2],h:f[3],c:f[4],k:norm(l)});
+}
+const areas=[];
+for(const l of $('tree').textContent.trim().split('\n')){
+ const f=l.split('|');
+ if(l[0]==='@')areas.push({id:f[0].slice(1),n:f[1],row:f[2],p:f[3],g:[]});
+ else areas.at(-1).g.push({q:f[0].slice(2),w:f[1],k:norm(f[0]+f[1]),t:f[2].split(' ; ').map(n=>terms.find(t=>t.n===n.trim()))});
+}
+$('map').innerHTML=[['flow','データの流れ'],['base','流れの下で支える'],['around','流れを毎日、安全に回す']].map(([r,n])=>`<p>${n}</p><div class="${r}">${areas.filter(a=>a.row===r).map(a=>`<a href="#${a.id}"><b>${esc(a.n)}</b><span>${esc(a.p)}</span></a>`).join('')}</div>`).join('');
+let s={v:'map',q:'',d:-1,hide:false,open:[]};
+const term=(t,h)=>`<article class="t${s.open.includes(t.i)?' open':''}" data-i="${t.i}"><div><${h}>${esc(t.n)}</${h}>${t.a?`<p class="alt">${fmt(t.a)}</p>`:''}</div><div class="m"><button class="show">意味を見る</button><p>${fmt(t.m)}</p>${t.h?`<p class="hint"><b>見分け方</b>${fmt(t.h)}</p>`:''}${CH[t.c]?`<p class="ch">学習テキスト：<a href="${CH[t.c]}">${esc(t.c)}</a></p>`:""}</div></article>`;
+$('tabs').innerHTML=['すべて',...doms.map(d=>d.n)].map((n,i)=>`<button data-d="${i-1}">${esc(n)}</button>`).join('');
+const draw=()=>{
+ const w=norm(s.q).split(/\s+/).filter(Boolean);
+ const map=s.v==='map';
+ const group=g=>w.length&&!w.every(x=>g.k.includes(x))?g.t.filter(t=>w.every(x=>t.k.includes(x))):g.t;
+ const shown=areas.map(a=>({...a,g:a.g.map(g=>({...g,t:group(g)})).filter(g=>g.t.length)})).filter(a=>a.g.length);
+ const hit=map?shown.flatMap(a=>a.g.flatMap(g=>g.t)):terms.filter(t=>(s.d<0||t.d===s.d)&&w.every(x=>t.k.includes(x)));
+ $('map').hidden=!map||w.length>0;$('tabs').hidden=map;
+ $('count').textContent=hit.length?`${hit.length}語`:'見つかりません。別の言葉で探してください。';
+ $('list').className=s.hide?'hide':'';
+ $('list').innerHTML=map
+  ?shown.map(a=>`<section id="${a.id}"><h2>${esc(a.n)}</h2><p class="lead">${esc(a.p)}</p>${a.g.map(g=>`<div class="q"><h3>${esc(g.q)}</h3><p class="why">${fmt(g.w)}</p><div class="ts">${g.t.map(t=>term(t,'h4')).join('')}</div></div>`).join('')}</section>`).join('')
+  :doms.map((d,i)=>{const g=hit.filter(t=>t.d===i);return g.length?`<section><h2>${esc(d.n)}<small>${d.p?'配分 '+d.p+'・':''}${g.length}語</small></h2>${g.map(t=>term(t,'h3')).join('')}</section>`:''}).join('');
+ document.querySelectorAll('#views button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===s.v));
+ document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===s.d));
+ $('hide').setAttribute('aria-pressed',s.hide);
+};
+$('q').addEventListener('input',e=>{s.q=e.target.value;draw()});
+$('map').addEventListener('click',e=>{const a=e.target.closest('a');if(a){e.preventDefault();$(a.hash.slice(1)).scrollIntoView()}});
+$('views').addEventListener('click',e=>{const b=e.target.closest('button');if(b){s.v=b.dataset.v;draw()}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){s.d=+b.dataset.d;draw()}});
+$('hide').addEventListener('click',()=>{s.hide=!s.hide;s.open=[];draw()});
+$('list').addEventListener('click',e=>{if(e.target.className==='show'){const a=e.target.closest('.t');a.classList.add('open');s.open.push(+a.dataset.i)}});
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>s);
+const start=d=>{if(d&&'q'in d)s={...s,...d};$('q').value=s.q;draw()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script>
+</body></html>
