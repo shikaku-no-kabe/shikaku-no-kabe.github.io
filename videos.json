@@ -12,7 +12,7 @@
 ["ai901-similar-features","似た機能の見分け方","AI-901",["似た機能の見分け方"]],
 ["dep-v1-base","Databricksの基礎","DE Professional",["Delta Lakeの仕組み","マネージドテーブルと外部テーブル","Sparkの分散処理の仕組み","コンピュートの選び方"]],
 ["dep-v2-ingest","データの取り込み","DE Professional",["Auto Loaderの使い方","Auto Loaderのスキーマ進化","Kafkaからのデータ取り込み","Lakeflow Connectの使い方","Lakehouse Federation","OpenSharingでのデータ共有"]],
-["dep-v3-streaming","ストリーム処理","DE Professional",["チェックポイントの仕組み","出力モードとトリガーの選び方","ウォーターマークの仕組み","foreachBatchの使い方","ストリーム結合の仕組み"]],
+["dep-v3-streaming","ストリーム処理","DE Professional",["データパイプラインの全体像","ストリーム処理の基本","チェックポイントの仕組み","出力モードとトリガーの選び方","ウォーターマークの仕組み","重複した注文の除き方","foreachBatchの使い方","ストリーム結合の仕組み","パイプラインの仕上げと運用"]],
 ["dep-v4-pipeline","パイプラインとテスト","DE Professional",["宣言型パイプラインの使い方","ストリーミングテーブルとMVの違い","AUTO CDCの使い方","expectationsの使い方","Pythonモジュールとライブラリ管理","データパイプラインのテスト"]],
 ["dep-v5-model","加工とモデリング","DE Professional",["ウィンドウ関数の使い方","JOINで行が重複する原因","UDFの種類と選び方","VARIANT型の使い方","ファクトとディメンションの設計","メトリックビューの使い方"]],
 ["dep-v6-cost","コストと性能","DE Professional",["Liquid Clustering","削除ベクトルの仕組み","Change Data Feed","クエリプロファイルの見方","データスキューとスピルの対処"]],
